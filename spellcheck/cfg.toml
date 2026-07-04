@@ -1,0 +1,4 @@
+[Hunspell]
+search_dirs = ["."]
+extra_dictionaries = ["rgrab.dic"]
+use_builtin = true
